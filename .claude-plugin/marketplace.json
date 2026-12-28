@@ -1,0 +1,13 @@
+{
+  "name": "tota1099",
+  "owner": { "name": "Renan Porto", "url": "https://tota1099.github.io" },
+  "description": "Renan Porto's agent skills.",
+  "plugins": [
+    {
+      "name": "tota1099",
+      "source": "./",
+      "description": "Architecture review skills: patterns, antipatterns and pitfalls.",
+      "category": "engineering"
+    }
+  ]
+}
