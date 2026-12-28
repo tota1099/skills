@@ -1,12 +1,12 @@
 {
   "name": "tota1099",
-  "version": "0.2.0",
-  "description": "Architecture review skills: patterns, antipatterns and pitfalls, one skill each, plus a full review that runs them in parallel.",
+  "version": "0.2.1",
+  "description": "Renan Porto's agent skills, grouped by category. First up: architecture review.",
   "author": { "name": "Renan Porto", "url": "https://tota1099.github.io" },
-  "homepage": "https://tota1099.github.io/en/tags/architecture-series/",
+  "homepage": "https://tota1099.github.io/en/",
   "repository": "https://github.com/tota1099/skills",
   "license": "MIT",
-  "keywords": ["architecture", "patterns", "antipatterns", "code-review"],
+  "keywords": ["skills", "engineering", "architecture", "patterns", "antipatterns", "code-review"],
   "skills": [
     "./skills/architecture/architecture-review",
     "./skills/architecture/classify-decision",

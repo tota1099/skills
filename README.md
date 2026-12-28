@@ -1,6 +1,6 @@
 # tota1099 skills
 
-Claude Code skills that review a project's architecture. They grow along with my [series on architecture patterns, antipatterns and pitfalls](https://tota1099.github.io/en/tags/architecture-series/): each published post becomes one or more skills.
+My agent skills for Claude Code: the ones I write for my own work, grouped by category. Many of them start as a post on [my blog](https://tota1099.github.io/en/).
 
 ## Install
 
@@ -10,6 +10,10 @@ Claude Code skills that review a project's architecture. They grow along with my
 ```
 
 ## Skills
+
+### [Architecture](./skills/architecture/README.md)
+
+Review a project's architecture. They grow along with my [series on architecture patterns, antipatterns and pitfalls](https://tota1099.github.io/en/tags/architecture-series/).
 
 | Skill | What it does | Post |
 |---|---|---|
@@ -24,11 +28,11 @@ Claude Code skills that review a project's architecture. They grow along with my
 
 ## Adding a skill
 
-1. Create `skills/architecture/<family>/<name>/SKILL.md`, where family is `fundamentals`, `patterns`, `antipatterns` or `pitfalls`. Names are unique across the plugin.
-2. Keep the `Report` section of the existing audits, with verdicts that fit the new one.
-3. Add the path to `.claude-plugin/plugin.json`, bump `version`, and add a row to the table above and a line to `skills/architecture/README.md`.
+1. Create `skills/<category>/<name>/SKILL.md`. Names are unique across the plugin, whatever the category.
+2. Add the path to `.claude-plugin/plugin.json` and bump `version`.
+3. Add it to the table above and to `skills/<category>/README.md`. A new category gets its own section here and its own README.
 
-`architecture-review` finds new audits by folder, so it needs no change. Skills directly under `skills/architecture/` are not audits.
+Architecture audits have [extra rules](./skills/architecture/README.md#adding-an-audit).
 
 Check and try it locally:
 
@@ -39,4 +43,4 @@ claude --plugin-dir .
 
 ## Credits
 
-The concepts come from the work of Mark Richards, Neal Ford and Raju Gandhi, especially *Software Architecture Patterns, Antipatterns, and Pitfalls* (O'Reilly, 2026). The text here is my own, and this project is not affiliated with the authors.
+The architecture concepts come from the work of Mark Richards, Neal Ford and Raju Gandhi, especially *Software Architecture Patterns, Antipatterns, and Pitfalls* (O'Reilly, 2026). The text here is my own, and this project is not affiliated with the authors.

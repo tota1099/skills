@@ -21,3 +21,10 @@ Skills that review a project's architecture. All of them are user-invoked: they 
 
 - **[architecture-by-implication](./antipatterns/architecture-by-implication/SKILL.md)**: Find decisions the system needed and nobody consciously made.
 - **[witches-brew](./antipatterns/witches-brew/SKILL.md)**: Find the same kind of problem solved in several ways with no criteria.
+
+## Adding an audit
+
+1. Create `skills/architecture/<family>/<name>/SKILL.md`, where family is `fundamentals`, `patterns`, `antipatterns` or `pitfalls`.
+2. Keep the `Applies when` and `Report` sections of the existing audits, with verdicts that fit the new one.
+
+`architecture-review` finds new audits by folder, so it needs no change. Skills directly under `skills/architecture/` are not audits.
